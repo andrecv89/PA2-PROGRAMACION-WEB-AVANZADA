@@ -1,0 +1,15 @@
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #0f172a;
+  border-top: 1px solid #1e293b;
+  color: #475569;
+  font-size: 0.82rem;
+  margin-top: auto;
+}
+
+.sub {
+  color: #334155;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+}
